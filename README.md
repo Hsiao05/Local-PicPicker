@@ -42,6 +42,8 @@ A lightweight local image picker and viewer built with Python + Flask, with tag/
 
 ## Screens and interaction / 界面与交互
 
+<img width="612" height="144" alt="image" src="https://github.com/user-attachments/assets/5a3d2747-c22f-49da-989c-87e0aa239ff6" />
+
 ### Modes / 模式
 
 - **Grid (缩略图/总览)**: fast scan, single/multi-select, double-click to viewer
