@@ -1,4 +1,4 @@
-# Image Picker & Viewer / 图片查看与选图工具
+# Local-PicPicker / 图片查看与选图工具
 
 A lightweight local image picker and viewer built with Python + Flask, with tag/rating/note workflows designed for fast manual curation.
 
