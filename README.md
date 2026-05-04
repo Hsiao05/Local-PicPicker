@@ -62,7 +62,7 @@ A lightweight local image picker and viewer built with Python + Flask, with tag/
 ## Project structure / 项目结构
 
 ```text
-image_picker.py        # Single-file app (backend + embedded frontend)
+Local-PicPicker.py        # Single-file app (backend + embedded frontend)
 ```
 
 ### Releases/打包后的版本：
@@ -103,7 +103,7 @@ pip install flask pillow
 
 ## Quick start / 快速开始
 
-### Method 1. Download and run `image_picker.py` 下载 Python 文件运行
+### Method 1. Download and run `Local-PicPicker.py` 下载 Python 文件运行
 
 Install dependencies 安装依赖：
 
@@ -112,7 +112,7 @@ pip install flask pillow
 ```
 Run 运行：
 ```bash
-python image_picker.py
+python Local-PicPicker.py
 ```
 
 On startup, a dialog lets you choose 启动时会弹出目录选择对话框：
@@ -123,7 +123,7 @@ On startup, a dialog lets you choose 启动时会弹出目录选择对话框：
 You can also pass a folder path via CLI argument 也可以通过命令行参数直接指定图片目录：
 
 ```bash
-python image_picker.py /path/to/your/images
+python Local-PicPicker.py /path/to/your/images
 ```
 **DO NOT** close the command-line window while running the program (Windows: Cmd; macOS: Terminal) 运行程序时**不要**关闭命令行窗口（windows：命令提止符；macOS：终端）
 
